@@ -1521,7 +1521,7 @@
     "docNo": "제26-1810995-000801 호",
     "company": "안산 고잔동 675",
     "location": "경기도 안산시 단원구 고잔동 675 출입구 앞 좌우 20m (출입구 제외, 통행로 확보)",
-    "period": "2026-12-16 ~ 2027-01-13 (11:00~23:59)",
+    "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "안산단원경찰서",
     "date": "2026-12-14",
     "reporter": "박문철",
@@ -1532,7 +1532,7 @@
     "source": "2026-12-14 안산단원경찰서 통합 접수증 사진",
     "receiptImageUrl": "https://drive.google.com/file/d/1UYOCtfJfOm961bCAJ6NPRvpGZCxhHahz/view",
     "contactImageUrl": "https://drive.google.com/file/d/117qGucTEKYJYnPPlGIqjcu6Ji8vSfUxK/view",
-    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
+    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. ⑤항 일일 집회시간은 11:00~23:59. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
     "id": 156
   },
   {
@@ -1540,7 +1540,7 @@
     "docNo": "제26-1810995-000801 호",
     "company": "안산 고잔동 542-1",
     "location": "경기도 안산시 단원구 고잔동 542-1 출입구 앞 좌우 20m (출입구 제외, 통행로 확보)",
-    "period": "2026-12-16 ~ 2027-01-13 (11:00~23:59)",
+    "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "안산단원경찰서",
     "date": "2026-12-14",
     "reporter": "박문철",
@@ -1551,7 +1551,7 @@
     "source": "2026-12-14 안산단원경찰서 통합 접수증 사진",
     "receiptImageUrl": "https://drive.google.com/file/d/1UYOCtfJfOm961bCAJ6NPRvpGZCxhHahz/view",
     "contactImageUrl": "https://drive.google.com/file/d/117qGucTEKYJYnPPlGIqjcu6Ji8vSfUxK/view",
-    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
+    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. ⑤항 일일 집회시간은 11:00~23:59. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
     "id": 157
   },
   {
@@ -1559,7 +1559,7 @@
     "docNo": "제26-1810995-000801 호",
     "company": "안산 변영로 142 SK데이터센터",
     "location": "경기도 안산시 단원구 변영로 142 SK데이터센터 원청 사무실 앞 좌우 20m (출입구 제외, 통행로 확보)",
-    "period": "2026-12-16 ~ 2027-01-13 (11:00~23:59)",
+    "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "안산단원경찰서",
     "date": "2026-12-14",
     "reporter": "박문철",
@@ -1570,7 +1570,7 @@
     "source": "2026-12-14 안산단원경찰서 통합 접수증 사진",
     "receiptImageUrl": "https://drive.google.com/file/d/1UYOCtfJfOm961bCAJ6NPRvpGZCxhHahz/view",
     "contactImageUrl": "https://drive.google.com/file/d/117qGucTEKYJYnPPlGIqjcu6Ji8vSfUxK/view",
-    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
+    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. ⑤항 일일 집회시간은 11:00~23:59. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
     "id": 158
   },
   {
@@ -1578,7 +1578,7 @@
     "docNo": "제26-1810995-000801 호",
     "company": "안산 성곡동 712",
     "location": "경기도 안산시 단원구 성곡동 712 제1·3게이트 앞 좌우 20m 및 하위 1개 차로 (출입구 제외, 통행로 확보)",
-    "period": "2026-12-16 ~ 2027-01-13 (11:00~23:59)",
+    "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "안산단원경찰서",
     "date": "2026-12-14",
     "reporter": "박문철",
@@ -1589,7 +1589,7 @@
     "source": "2026-12-14 안산단원경찰서 통합 접수증 사진",
     "receiptImageUrl": "https://drive.google.com/file/d/1UYOCtfJfOm961bCAJ6NPRvpGZCxhHahz/view",
     "contactImageUrl": "https://drive.google.com/file/d/117qGucTEKYJYnPPlGIqjcu6Ji8vSfUxK/view",
-    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
+    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. ⑤항 일일 집회시간은 11:00~23:59. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
     "id": 159
   },
   {
@@ -1597,7 +1597,7 @@
     "docNo": "제26-1810995-000801 호",
     "company": "안산 성곡동 668-1",
     "location": "경기도 안산시 단원구 성곡동 668-1 각 게이트 앞 좌우 20m (출입구 제외, 통행로 확보)",
-    "period": "2026-12-16 ~ 2027-01-13 (11:00~23:59)",
+    "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "안산단원경찰서",
     "date": "2026-12-14",
     "reporter": "박문철",
@@ -1608,7 +1608,7 @@
     "source": "2026-12-14 안산단원경찰서 통합 접수증 사진",
     "receiptImageUrl": "https://drive.google.com/file/d/1UYOCtfJfOm961bCAJ6NPRvpGZCxhHahz/view",
     "contactImageUrl": "https://drive.google.com/file/d/117qGucTEKYJYnPPlGIqjcu6Ji8vSfUxK/view",
-    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
+    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. ⑤항 일일 집회시간은 11:00~23:59. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
     "id": 160
   },
   {
@@ -1616,7 +1616,7 @@
     "docNo": "제26-1810995-000801 호",
     "company": "안산 신길온천역 맞은편",
     "location": "경기도 안산시 단원구 신길온천역 맞은편 하위 1개 차로",
-    "period": "2026-12-16 ~ 2027-01-13 (11:00~23:59)",
+    "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "안산단원경찰서",
     "date": "2026-12-14",
     "reporter": "박문철",
@@ -1627,7 +1627,7 @@
     "source": "2026-12-14 안산단원경찰서 통합 접수증 사진",
     "receiptImageUrl": "https://drive.google.com/file/d/1UYOCtfJfOm961bCAJ6NPRvpGZCxhHahz/view",
     "contactImageUrl": "https://drive.google.com/file/d/117qGucTEKYJYnPPlGIqjcu6Ji8vSfUxK/view",
-    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
+    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. ⑤항 일일 집회시간은 11:00~23:59. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
     "id": 161
   },
   {
@@ -1635,7 +1635,7 @@
     "docNo": "제26-1810995-000801 호",
     "company": "안산 신길동 109",
     "location": "경기도 안산시 단원구 신길동 109 각 출입구 앞 좌우 20m 및 하위 1개 차로 (출입구 제외, 통행로 확보)",
-    "period": "2026-12-16 ~ 2027-01-13 (11:00~23:59)",
+    "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "안산단원경찰서",
     "date": "2026-12-14",
     "reporter": "박문철",
@@ -1646,7 +1646,7 @@
     "source": "2026-12-14 안산단원경찰서 통합 접수증 사진",
     "receiptImageUrl": "https://drive.google.com/file/d/1UYOCtfJfOm961bCAJ6NPRvpGZCxhHahz/view",
     "contactImageUrl": "https://drive.google.com/file/d/117qGucTEKYJYnPPlGIqjcu6Ji8vSfUxK/view",
-    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
+    "verificationNote": "7개 현장을 접수증 1장으로 통합 접수. ⑤항 일일 집회시간은 11:00~23:59. 장대희 정보관이 주담당(010-5217-4396)이나 2026년 12월 20일까지 휴가이므로, 그동안 이정현 정보관(010-3329-3530)에게 연락.",
     "id": 162
   },
   {
@@ -1663,7 +1663,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001004",
     "receiptImageUrl": "https://drive.google.com/file/d/1oiIVUHhNKyuQAjLsDhnu2IVoZ84ZcwOV/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 163
   },
   {
@@ -1680,7 +1680,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001005",
     "receiptImageUrl": "https://drive.google.com/file/d/1RSgB4Bkk4O3XJEiAru9NrpOODqUB6t4O/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 164
   },
   {
@@ -1697,7 +1697,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001006",
     "receiptImageUrl": "https://drive.google.com/file/d/11T7svnr-4LxdyUi-tzjSbe1yJRa1j4u5/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 165
   },
   {
@@ -1714,7 +1714,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001007",
     "receiptImageUrl": "https://drive.google.com/file/d/1MDad3DUEV3Iy5YhxVYTSxtc_K1stHlQy/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 166
   },
   {
@@ -1731,7 +1731,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001003",
     "receiptImageUrl": "https://drive.google.com/file/d/1R_lURlZQt-z52qZOCmHy8cs6CoGqV5Yk/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 167
   },
   {
@@ -1748,7 +1748,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001002",
     "receiptImageUrl": "https://drive.google.com/file/d/1q89wLv_3bvF0T5TKNO2qmGZinUGORiSO/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 168
   },
   {
@@ -1765,7 +1765,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001001",
     "receiptImageUrl": "https://drive.google.com/file/d/1r-9GypjNJnxDUwAdFbnAaV93RA-Yt50V/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 169
   },
   {
@@ -1782,7 +1782,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 001000",
     "receiptImageUrl": "https://drive.google.com/file/d/1W23hDeWLgEZHEQr8Kc3VggIxjIFw0qK1/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 170
   },
   {
@@ -1799,7 +1799,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 000999",
     "receiptImageUrl": "https://drive.google.com/file/d/1qoGnlGGqdEUTAvnXnQqLmIruE_l3aidK/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 171
   },
   {
@@ -1816,7 +1816,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 000998",
     "receiptImageUrl": "https://drive.google.com/file/d/1DakWIlApj7eFRAGiXddGwk12abcwwLBx/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 172
   },
   {
@@ -1833,7 +1833,7 @@
     "source": "2026-12-14 시흥경찰서 접수증 000997",
     "receiptImageUrl": "https://drive.google.com/file/d/1TjdtRaQbhhm8d3jZCkozidJ15-ttsjK6/view",
     "contactImageUrl": "https://drive.google.com/file/d/1ax0G4J0gs-U5m7zFVpusyfQwsY17xgZN/view",
-    "verificationNote": "특이사항 없음.",
+    "verificationNote": "특이사항 없음. 접수증 ⑤항 일일 집회시간 09:30~23:59.",
     "id": 173
   },
   {
