@@ -1396,5 +1396,34 @@
     "receiptImageUrl": "https://drive.google.com/file/d/1XvCa-VdVIyXKMM1FNajmLSvg1yrJlN5f/view",
     "note": "chunsung 자료상 접수시각 2026-11-16 10:48, 신고인원 900명. 최초 개최일 2026-11-20 13:30. 원본 참고사항에 따른 첫날·마지막날 시간 제한 확인 필요.",
     "id": 147
+  },
+  {
+    "id": 148,
+    "branch": "북부지부",
+    "docNo": "제26-1810995-000368 호",
+    "company": "성남동 2314",
+    "location": "경기도 성남시 중원구 성남동 2314",
+    "period": "2026-12-16 ~ 2027-01-13 (10:00~23:59)",
+    "agency": "성남중원경찰서",
+    "date": "2026-12-14",
+    "reporter": "장수원",
+    "officer": "이영준 (치안정보외사안보계)",
+    "phone": "010-7125-6198",
+    "source": "2026-12-14_성남중원_000368_성남동2314_연장접수증.jpg; Google Drive 1yEZ6kqR1Voh7fCTvZ_PlMcWCaXg805Ue"
+  },
+  {
+    "id": 149,
+    "branch": "북부지부",
+    "docNo": "제26-1810995-000367 호",
+    "company": "성남동 3199",
+    "location": "경기도 성남시 중원구 성남동 3199",
+    "period": "2026-12-16 ~ 2027-01-13 (10:00~23:59)",
+    "agency": "성남중원경찰서",
+    "date": "2026-12-14",
+    "reporter": "장수원",
+    "officer": "이영준 (치안정보외사안보계)",
+    "phone": "010-7125-6198",
+    "source": "2026-12-14_성남중원_000367_성남동3199_신규접수증.jpg; Google Drive 1h9bK4dJ7wWOib9vOWZszsNGnt-_2VNay",
+    "verificationNote": "후순위 집회신고. 집회 중복 시 담당 정보관과 위치 조율 필요."
   }
 ]
