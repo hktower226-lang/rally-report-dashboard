@@ -1902,7 +1902,8 @@
     "phone": "031-8041-6298",
     "source": "2026-12-14 안양만안경찰서 접수증 000768",
     "verificationNote": "접수증상 집회 시작·종료 시각이 모두 12:00로 기재됨. 실제 집회 운영 전 담당자 확인 권장.",
-    "id": 177
+    "id": 177,
+    "receiptImageUrl": "https://drive.google.com/file/d/1QxKEOWxbJK4RKBqHnNw3qgercjNTCRmC/view"
   },
   {
     "branch": "북서지부",
@@ -2116,7 +2117,9 @@
     "source": "2026-12-14 안양동안경찰서 접수증 000537 및 질서유지선 고지서",
     "verificationNote": "접수증과 질서유지선 고지서 확인. 집회 개시 48시간 전 담당 정보관 통보 협조 등 조건 기재.",
     "id": 191,
-    "note": "접수증상 집회 시작·종료 시각이 모두 11:15로 기재되어 실제 허용시간 확인 필요."
+    "note": "접수증상 집회 시작·종료 시각이 모두 11:15로 기재되어 실제 허용시간 확인 필요.",
+    "receiptImageUrl": "https://drive.google.com/file/d/1qKlpb-1M10y26MTP6yCyN6Y83ToiQ2db/view",
+    "noticeImageUrl": "https://drive.google.com/file/d/1WjfQS3Aed-ls1LnfaGZK5emF40QwPfZy/view"
   },
   {
     "branch": "용인지부",
