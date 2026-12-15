@@ -2159,20 +2159,21 @@
     "noticeImageUrl": "https://drive.google.com/file/d/1W7yj4xgJ1IiOD0g8ABx1Rf8er6oixjzU/view?usp=drivesdk"
   },
   {
-    "branch": "남부지부",
+    "branch": "수도권통합본부",
     "docNo": "제26-1810995-000251 호",
-    "company": "HDC 정문 앞 집회 장소",
-    "location": "경기도 양평군 서종면 문호리 98 HDC 정문 앞 입구 삼거리 (사유지 제외)",
+    "company": "현대산업개발 확대2",
+    "location": "경기도 양평군 (상세 주거지 주소 비공개)",
     "period": "2026-12-16 ~ 2027-01-13 (00:00~23:59)",
     "agency": "양평경찰서",
     "date": "2026-12-14",
-    "reporter": "박문철",
+    "reporter": "",
     "officer": "김충구",
     "phone": "031-770-9356",
-    "source": "2026-12-14 양평경찰서 접수증 000251",
-    "verificationNote": "집회 시 최소 2일 전 경찰서에 사전 연락 필요.",
+    "source": "2026-12-14_HDC현대산업개발확대2_양평경찰서_000251_접수증_공유용.jpg",
+    "verificationNote": "집회 시 최소 2일 전 경찰서에 사전 연락 필요(기존 전달사항). 주최자 박문철, 실제 신고인 미확인. 사용자 지정에 따라 남부지부에서 수도권통합본부로 재분류. 공유용 접수증은 상세 주거지 주소 가림 처리.",
     "id": 193,
-    "receiptImageUrl": "https://drive.google.com/file/d/10iEjlHKU1S_sAoaNPc3JVuIjE_Z6zC7C/view?usp=drivesdk"
+    "receiptImageUrl": "https://drive.google.com/file/d/135_i8JKmGHVX3ZnFD75jxqMyp7f9YYUL/view?usp=drivesdk",
+    "note": "접수시각 15:24, 신고인원 400명. 명칭: 건설재해 예방 및 건설현장 환경 개선. 사유지 제외, 보행자·차량 통행로 확보, 질서유지선 및 소음기준 준수."
   },
   {
     "branch": "동부지부",
