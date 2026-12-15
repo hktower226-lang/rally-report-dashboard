@@ -3108,5 +3108,37 @@
     "verificationNote": "접수증 1장 5개소. 본사 별도 분류.",
     "id": 267,
     "receiptImageUrl": "https://drive.google.com/file/d/1qPXCOK5KdS8H8Ye2oSDAb2JceSLSzOR6/view?usp=drivesdk"
+  },
+  {
+    "id": 268,
+    "branch": "수도권통합본부",
+    "docNo": "제26-1810001-000485 호",
+    "company": "삼성물산 주식회사,삼성이엔에이",
+    "location": "강동구 상일로6길 26 삼성E&A 앞 좌우측 인도 및 하위 1개 차로 (출입구 제외, 출입구로부터 3m 이상 띄우고 선순위 집회 개최 시 정보관과 협의)",
+    "period": "2026-11-20 10:07 ~ 2026-12-16 23:59 / 매일 00:00 ~ 23:59 (첫날·마지막날 시간 제한)",
+    "agency": "서울강동경찰서",
+    "date": "2026-11-16",
+    "reporter": "임광호",
+    "officer": "박태민",
+    "phone": "010-7383-9586",
+    "source": "chunsung 서울본부 신고 내역 32 / 삼성물산 주식회사,삼성이엔에이·아이에스동서(주)_접수2026-11-16_26-1810001-000485.jpg",
+    "receiptImageUrl": "https://drive.google.com/file/d/1j0QnkXYp59mna3NQMkS40oP-CL9yhcG2/view?usp=drivesdk",
+    "note": "2026-11-16 접수증 원본 및 접수자·담당정보관 표기 확인. 이전 신고는 previousReports에 보관. 상단 개최일시는 00:00~23:59이나 참고사항에 집회 시작일 10:07, 종료일 23:59로 기재되어 첫날·마지막날 제한을 반영.  / 접수시각 2026-11-16 12:34 / 신고인원 900명 / 회사 대표 남궁홍"
+  },
+  {
+    "id": 269,
+    "branch": "수도권통합본부",
+    "docNo": "제26-1810001-002849 호",
+    "company": "HDC 현대산업개발(주)",
+    "location": "서울시 용산구 용산역 잔디광장 남측 인도 및 1개 차로 (보행자·차량 통행로 확보)",
+    "period": "2026-11-20 ~ 2026-12-16 / 매일 00:00 ~ 23:59",
+    "agency": "서울용산경찰서",
+    "date": "2026-11-16",
+    "reporter": "김기표",
+    "officer": "김진선",
+    "phone": "010-3080-8338",
+    "source": "chunsung 서울본부 신고 내역 60 / HDC 현대산업개발(주)_접수2026-11-16_26-1810001-002849.jpg",
+    "receiptImageUrl": "https://drive.google.com/file/d/1hlml6ziFA8hKit7KopUqNqIRRGDTDnFh/view?usp=drivesdk",
+    "note": "2026-11-16 접수증 원본 및 접수자·담당정보관 표기 확인. 이전 신고는 previousReports에 보관. 김진선 정보관 전화번호 010-3080-8338은 사용자 확인 내용 반영. / 접수시각 2026-11-16 09:10 / 신고인원 200명 / 회사 대표 최익훈"
   }
 ]
