@@ -3140,5 +3140,22 @@
     "source": "chunsung 서울본부 신고 내역 60 / HDC 현대산업개발(주)_접수2026-11-16_26-1810001-002849.jpg",
     "receiptImageUrl": "https://drive.google.com/file/d/1hlml6ziFA8hKit7KopUqNqIRRGDTDnFh/view?usp=drivesdk",
     "note": "2026-11-16 접수증 원본 및 접수자·담당정보관 표기 확인. 이전 신고는 previousReports에 보관. 김진선 정보관 전화번호 010-3080-8338은 사용자 확인 내용 반영. / 접수시각 2026-11-16 09:10 / 신고인원 200명 / 회사 대표 최익훈"
+  },
+  {
+    "id": 270,
+    "branch": "수도권통합본부",
+    "docNo": "제26-1810001-001168 호",
+    "company": "코오롱 관련 호텔 카푸치노",
+    "location": "서울특별시 강남구 봉은사로 155 (논현동) 호텔 카푸치노 (사유지 및 진출입로 제외, 통행로 확보)",
+    "period": "2026-12-17 ~ 2027-01-14 (매일 00:00~23:59, 첫날 09:20~마지막날 23:59)",
+    "agency": "서울강남경찰서",
+    "date": "2026-12-15",
+    "reporter": "박문철",
+    "officer": "",
+    "phone": "",
+    "source": "2026-12-15_코오롱관련_호텔카푸치노_서울강남경찰서_001168_접수증.jpg",
+    "receiptImageUrl": "https://drive.google.com/file/d/16sGuA_On1fkl5Ll2M-uA0KUeAcndSl3S/view?usp=drivesdk",
+    "note": "접수시각 09:20, 신고인원 900명. 명칭: 최저입찰제 폐지 관련 집회 및 본사 면담. 선순위 집회와 개최 일시·장소 중복 시 사전 조율. 사유지·진출입로 제외 및 통행로 확보. 담당정보관 이름·연락처 미기재.",
+    "verificationNote": "코오롱 관련 호텔은 사용자 지정 명칭. 박문철은 접수증 주최자란 표기. 접수증 원본 참고사항 준수."
   }
 ]
