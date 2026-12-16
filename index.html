@@ -113,10 +113,10 @@ function groupOrder(a,b){
  if(ag!==2&&(as===1||as===2)){const n=companySubnumber(a)-companySubnumber(b);if(n)return n;}
  return dateOrder(a,b);
 }
-function filterData(){const q=document.getElementById("searchInput").value.toLocaleLowerCase("ko").trim();const fields=["company","location","docNo","period","agency","reporter","officer","branch","date","phone","verificationNote","note","notes","previousContact","secondaryOfficer","secondaryPhone"];const found=assemblyData.filter(item=>(selectedBranch==="전체"||safe(item.branch)===selectedBranch)&&(!q||fields.some(k=>safe(item[k]).toLocaleLowerCase("ko").includes(q)))).sort(groupOrder);renderTable(found);}
+function filterData(){const q=document.getElementById("searchInput").value.toLocaleLowerCase("ko").trim();const fields=["company","location","docNo","period","agency","reporter","officer","branch","date","phone","verificationNote","note","notes","previousContact","secondaryOfficer","secondaryPhone"];const found=assemblyData.filter(item=>(selectedBranch==="전체"||safe(item.branch)===selectedBranch)&&(!q||fields.some(k=>safe(item[k]).toLocaleLowerCase("ko").includes(q)))).sort(selectedBranch==="수도권통합본부"?groupOrder:dateOrder);renderTable(found);}
 function renderTable(items){document.getElementById("currentCountDisplay").textContent=items.length;const uniqueDocuments=new Set(items.map(item=>[safe(item.agency),safe(item.date),safe(item.docNo)].join("|")));document.getElementById("currentDocumentCountDisplay").textContent=uniqueDocuments.size;body.replaceChildren();if(!items.length){const tr=document.createElement("tr"),td=node("td",assemblyData.length?"해당 조건의 신고 내역이 없습니다.":"신고 내역이 없습니다.","no-result");td.colSpan=13;tr.append(td);body.append(tr);return;}
 const groupCounts=items.reduce((counts,item)=>{counts[companyGroup(item)]++;return counts;},[0,0,0,0]);
- const hasCompanyGroups=groupCounts.slice(0,3).some(Boolean);
+ const hasCompanyGroups=selectedBranch==="수도권통합본부"&&groupCounts.slice(0,3).some(Boolean);
  let previousGroup=-1;
  items.forEach((item,i)=>{
  const group=companyGroup(item);
