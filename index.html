@@ -34,6 +34,7 @@ th{background:#f8fafc;color:#475569;font-weight:600;white-space:nowrap}
 tr.row-soon{background:#fffbeb}tr.row-ended{background:#fff1f2}
 .copy-btn{display:block;margin-top:7px;padding:6px 10px;border:1px solid #93c5fd;border-radius:6px;background:#eff6ff;color:#1d4ed8;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.copy-btn:hover{background:#dbeafe}.copy-btn:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
 .phone-link{color:#0284c7;text-decoration:none;font-weight:500}.note-cell{min-width:260px;max-width:420px;white-space:normal;line-height:1.45;color:#475569;font-size:12px}.no-result{text-align:center;padding:40px;color:#94a3b8}
+.company-group-row .company-group-heading{background:#e0ecfa;color:#1e3a5f;font-size:14px;font-weight:750;padding:11px 14px;border-top:2px solid #bfdbfe;border-bottom:1px solid #bfdbfe;text-align:left}
 </style>
 </head>
 <body>
@@ -78,9 +79,52 @@ async function copyCompanyAddress(item,button){
   button.textContent="✓ 복사완료";
  }catch(e){console.error("Clipboard Error:",e);button.textContent="복사 실패"; }
 }
-function filterData(){const q=document.getElementById("searchInput").value.toLocaleLowerCase("ko").trim();const fields=["company","location","docNo","period","agency","reporter","officer","branch","date","phone","verificationNote","note","notes","previousContact","secondaryOfficer","secondaryPhone"];const found=assemblyData.filter(item=>(selectedBranch==="전체"||safe(item.branch)===selectedBranch)&&(!q||fields.some(k=>safe(item[k]).toLocaleLowerCase("ko").includes(q)))).sort((a,b)=>safe(b.date).localeCompare(safe(a.date))||(Number(b.id)||0)-(Number(a.id)||0));renderTable(found);}
+const companyGroupNames=["HDC 현대산업개발","코오롱그룹","삼성그룹","기타 신고"];
+function companyGroup(item){
+ const name=safe(item.company);
+ if(/HDC|현대\s*산업\s*개발/i.test(name))return 0;
+ if(/코오롱/.test(name))return 1;
+ if(/삼성/.test(name))return 2;
+ return 3;
+}
+function companySubgroup(item,group){
+ const name=safe(item.company);
+ if(group===2){
+  if(/삼성그룹|삼성전자/.test(name))return 0;
+  if(/삼성물산|삼성\s*E\s*&\s*A|삼성이엔에이/i.test(name))return 1;
+  return 2;
+ }
+ if(/본사/.test(name)||/^HDC\s*현대산업개발(?:\(주\))?$/i.test(name.trim()))return 0;
+ if(/확대/.test(name))return 1;
+ if(/호텔|안다즈|하얏트/.test(name))return 2;
+ return 3;
+}
+function companySubnumber(item){
+ const m=safe(item.company).match(/(?:확대|호텔)\s*(\d+)/);
+ return m?Number(m[1]):1;
+}
+function dateOrder(a,b){return safe(b.date).localeCompare(safe(a.date))||(Number(b.id)||0)-(Number(a.id)||0);}
+function groupOrder(a,b){
+ const ag=companyGroup(a),bg=companyGroup(b);
+ if(ag!==bg)return ag-bg;
+ if(ag===3)return dateOrder(a,b);
+ const as=companySubgroup(a,ag),bs=companySubgroup(b,bg);
+ if(as!==bs)return as-bs;
+ if(ag!==2&&(as===1||as===2)){const n=companySubnumber(a)-companySubnumber(b);if(n)return n;}
+ return dateOrder(a,b);
+}
+function filterData(){const q=document.getElementById("searchInput").value.toLocaleLowerCase("ko").trim();const fields=["company","location","docNo","period","agency","reporter","officer","branch","date","phone","verificationNote","note","notes","previousContact","secondaryOfficer","secondaryPhone"];const found=assemblyData.filter(item=>(selectedBranch==="전체"||safe(item.branch)===selectedBranch)&&(!q||fields.some(k=>safe(item[k]).toLocaleLowerCase("ko").includes(q)))).sort(groupOrder);renderTable(found);}
 function renderTable(items){document.getElementById("currentCountDisplay").textContent=items.length;const uniqueDocuments=new Set(items.map(item=>[safe(item.agency),safe(item.date),safe(item.docNo)].join("|")));document.getElementById("currentDocumentCountDisplay").textContent=uniqueDocuments.size;body.replaceChildren();if(!items.length){const tr=document.createElement("tr"),td=node("td",assemblyData.length?"해당 조건의 신고 내역이 없습니다.":"신고 내역이 없습니다.","no-result");td.colSpan=13;tr.append(td);body.append(tr);return;}
-items.forEach((item,i)=>{const tr=document.createElement("tr");const status=periodStatus(item.period);if(status.cls==="status-ended")tr.classList.add("row-ended");else if(status.cls==="status-soon")tr.classList.add("row-soon");const cell=(value,cls)=>{const td=document.createElement("td");if(cls)td.append(node("span",value,cls));else td.textContent=safe(value);tr.append(td);return td;};cell(i+1);cell(item.branch,"branch-tag");cell(item.docNo,"doc-no");const company=cell("");company.append(node("strong",item.company));const copyBtn=node("button","📋 건설사·주소 복사","copy-btn");copyBtn.type="button";copyBtn.title="개최건설사와 개최장소 주소 함께 복사";copyBtn.addEventListener("click",()=>copyCompanyAddress(item,copyBtn));company.append(copyBtn);cell(item.location);cell(item.period,"event-period");cell(status.text,"status-badge "+status.cls);cell(item.agency);cell(item.date);cell(item.reporter);const td=cell("");
+const groupCounts=items.reduce((counts,item)=>{counts[companyGroup(item)]++;return counts;},[0,0,0,0]);
+ const hasCompanyGroups=groupCounts.slice(0,3).some(Boolean);
+ let previousGroup=-1;
+ items.forEach((item,i)=>{
+ const group=companyGroup(item);
+ if(hasCompanyGroups&&group!==previousGroup){
+  const section=document.createElement("tr"),heading=node("th",companyGroupNames[group]+" ("+groupCounts[group]+"개소)","company-group-heading");
+  section.className="company-group-row";heading.colSpan=13;heading.scope="rowgroup";section.append(heading);body.append(section);previousGroup=group;
+ }
+ const tr=document.createElement("tr");const status=periodStatus(item.period);if(status.cls==="status-ended")tr.classList.add("row-ended");else if(status.cls==="status-soon")tr.classList.add("row-soon");const cell=(value,cls)=>{const td=document.createElement("td");if(cls)td.append(node("span",value,cls));else td.textContent=safe(value);tr.append(td);return td;};cell(i+1);cell(item.branch,"branch-tag");cell(item.docNo,"doc-no");const company=cell("");company.append(node("strong",item.company));const copyBtn=node("button","📋 건설사·주소 복사","copy-btn");copyBtn.type="button";copyBtn.title="개최건설사와 개최장소 주소 함께 복사";copyBtn.addEventListener("click",()=>copyCompanyAddress(item,copyBtn));company.append(copyBtn);cell(item.location);cell(item.period,"event-period");cell(status.text,"status-badge "+status.cls);cell(item.agency);cell(item.date);cell(item.reporter);const td=cell("");
 const contacts=[{name:item.officer,phone:item.phone},{name:item.secondaryOfficer,phone:item.secondaryPhone}].filter(x=>safe(x.name).trim()||safe(x.phone).trim());
 contacts.forEach((contact,index)=>{if(index)td.append(document.createElement("br"));if(safe(contact.name).trim())td.append(document.createTextNode(safe(contact.name).trim()));const p=safe(contact.phone).trim();if(p&&p!=="-"){if(safe(contact.name).trim())td.append(document.createTextNode(" "));const a=node("a",p,"phone-link");a.href="tel:"+p.replace(/[^\d+]/g,"");td.append(a);}});
 const previous=safe(item.previousContact).trim();if(previous){if(td.childNodes.length)td.append(document.createElement("br"));td.append(document.createTextNode("이전 연락처: "));const a=node("a",previous,"phone-link");a.href="tel:"+previous.replace(/[^\d+]/g,"");td.append(a);}
